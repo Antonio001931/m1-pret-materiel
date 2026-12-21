@@ -6,7 +6,7 @@
 | **Nom et prénom** | ANDRIAMIHAVANA Tafita Joda Antonio|
 | **Date** |21/12/2026 |
 | **Durée réelle** | 4h|
-| **Dépôt public** |https://github.com/Antonio001931/m1-pret-materiel.git |
+| **Dépôt public** |https://github.com/Antonio001931/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
 | **Dernier commit** |22h40 |
 
