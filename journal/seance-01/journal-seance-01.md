@@ -8,7 +8,7 @@
 | **Durée réelle** | 4h|
 | **Dépôt public** |https://github.com/Antonio001931/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
-| **Dernier commit** |22h40 |
+| **Dernier commit** |23h |
 
 ---
 
