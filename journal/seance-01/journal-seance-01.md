@@ -5,10 +5,10 @@
 | **Numéro ETU** |ETU001931 |
 | **Nom et prénom** | ANDRIAMIHAVANA Tafita Joda Antonio|
 | **Date** |21/12/2026 |
-| **Durée réelle** | |
-| **Dépôt public** | |
+| **Durée réelle** | |4h
+| **Dépôt public** | |https://github.com/Antonio001931/m1-pret-materiel.git
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
-| **Dernier commit** | |
+| **Dernier commit** | |22h30
 
 ---
 
@@ -169,7 +169,7 @@ Pour le défi C (Tailwind), complétez la comparaison :
 
 ## 8. Liste de contrôle avant rendu
 
-- [ ] Pages validées sans erreur
+- [ ] Pages validées sans erreur:erreur 503 sur https://validator.w3.org/
 - [x] Numéro ETU renseigné en tête de journal
 - [x] Journal placé dans `journal/seance-01/` du dépôt public
 - [x] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`
